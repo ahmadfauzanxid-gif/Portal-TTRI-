@@ -1,4 +1,4 @@
-// Firebase Configuration TTRI-PORTAL
+// Konfigurasi Firebase Web untuk proyek ttri-portal
 export const firebaseConfig = {
   apiKey: "AIzaSyATPquKFYgOY6N37uqCvNQqh_0JWclT-uU",
   authDomain: "ttri-portal.firebaseapp.com",
