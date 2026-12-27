@@ -1,2 +1,10 @@
-// Ganti semua nilai placeholder dengan konfigurasi aplikasi Web dari Firebase Console.
-export const firebaseConfig = {apiKey:"ISI_API_KEY",authDomain:"ISI_PROJECT_ID.firebaseapp.com",projectId:"ISI_PROJECT_ID",storageBucket:"ISI_PROJECT_ID.appspot.com",messagingSenderId:"ISI_MESSAGING_SENDER_ID",appId:"ISI_APP_ID"};
+// Firebase Configuration TTRI-PORTAL
+export const firebaseConfig = {
+  apiKey: "AIzaSyATPquKFYgOY6N37uqCvNQqh_0JWclT-uU",
+  authDomain: "ttri-portal.firebaseapp.com",
+  projectId: "ttri-portal",
+  storageBucket: "ttri-portal.firebasestorage.app",
+  messagingSenderId: "828403711082",
+  appId: "1:828403711082:web:37876c505e6e570a889e13",
+  measurementId: "G-2XV8JN9TX2"
+};
